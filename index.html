@@ -296,6 +296,7 @@ ol.notes li{margin-bottom:12px;padding-left:4px}
 ol.notes a{color:var(--link)}
 .lens{margin-top:30px;max-width:78ch;border-left:6px solid var(--accent);background:var(--panel);padding:16px 20px;font-size:16px}
 .lens b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin-bottom:4px}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -308,11 +309,10 @@ ol.notes a{color:var(--link)}
       <a href="#ireland">Why Ireland</a>
       <a href="#classify">12-month window</a>
       <a href="#model">The model</a>
-      <a href="#anatomy">Annotated</a>
       <a href="model.html">Model page</a>
       <a href="#cpo">CPO pipeline</a>
+      <a href="#barriers">Barriers</a>
       <a href="#verdict">Will it help?</a>
-      <a href="#payoff">What changes</a>
       <a href="#notes">Notes</a>
     </div>
   </div>
@@ -323,7 +323,7 @@ ol.notes a{color:var(--link)}
     <div class="kicker">A proposal to help tackle vacancy and dereliction using registers Ireland already has</div>
     <h1>Ireland counts its empty homes <mark>five different ways.</mark></h1>
     <p class="sub">Depending on the definition, Ireland has 163,000 vacant homes or fewer than 4,000. Dereliction enforcement often stalls because owners cannot be found rather than because buildings are hidden. This page explains the problem, the barriers local authorities meet when they try to acquire derelict property compulsorily, why approaches used in other countries could face constitutional and data-protection challenges in Ireland, and how a federated data model might help without a new national database.</p>
-    <div class="lens"><b>The question behind this page</b> Would a data exchange help local authorities overcome the barriers and burden of compulsory purchase of derelict property? The evidence to answer this fully may not exist yet, so each section is read against the question, and the section on whether it would help sets out where the answer looks more and less likely.</div>
+    <div class="lens" hidden><b>The question behind this page</b> Would a data exchange help local authorities overcome the barriers and burden of compulsory purchase of derelict property? The evidence to answer this fully may not exist yet, so each section is read against the question, and the section on whether it would help sets out where the answer looks more and less likely.</div>
     <div class="cta">
       <a class="btn" href="#model">See the model</a>
       <a class="btn ghost" href="#classify">How classification works</a>
@@ -382,20 +382,6 @@ ol.notes a{color:var(--link)}
       Vacancy is largely an occupancy problem, whereas dereliction is largely an <mark>ownership</mark> problem, because the State must find the owner before it can serve a notice or levy a tax, and that is often the step that fails.
       <span class="who">This may help explain why local authorities had registered about 1,900 derelict properties in 2023 against about 19,000 identified by GeoDirectory<sup class="fnref"><a href="#fn12" id="r12">12</a></sup><sup class="fnref"><a href="#fn10" id="r10">10</a></sup>. Overlapping definitions of "derelict" add to the difficulty, and the proposed Derelict Property Tax would add another<sup class="fnref"><a href="#fn1" id="r1">1</a></sup>.</span>
     </div>
-
-    <h2 style="margin-top:90px">Barriers to compulsory purchase</h2>
-    <p class="lede">Local authorities have powers under the Derelict Sites Act 1990 to acquire derelict sites compulsorily<sup class="fnref"><a href="#fn2" id="r2">2</a></sup>, but each step depends on identifying the owner, serving them correctly and being able to show that this was done. The barriers below are the ones the data could most plausibly affect.</p>
-    <div class="an-grid g3" style="margin-top:34px">
-      <div class="an-card"><h4>Finding the owner</h4><p>A local authority must identify the owner before it can negotiate or serve notice. Title that is unregistered or out of date may leave the owner hard to trace<sup class="fnref"><a href="#fn8" id="r8">8</a></sup>.</p></div>
-      <div class="an-card"><h4>Serving notice correctly</h4><p>The Act requires notice to be served and advertised, and a consent application can fail if those requirements are not met. An Coimisiún Pleanála appears to have refused consent on this basis in at least one recent case<sup class="fnref"><a href="#fn3" id="r3">3</a></sup>.</p></div>
-      <div class="an-card"><h4>Estates and absent heirs</h4><p>Where an owner has died and the estate has not been administered, there may be nobody to negotiate with, to serve or to pay compensation to.</p></div>
-      <div class="an-card"><h4>Company and trust ownership</h4><p>The beneficial owner behind a company-held folio is not linked to property records, and access to the beneficial ownership register is now limited to those with a legitimate interest<sup class="fnref"><a href="#fn6" id="r6">6</a></sup>.</p></div>
-      <div class="an-card"><h4>Objection and consent</h4><p>An objection that is not withdrawn means the local authority must seek consent from An Coimisiún Pleanála, which adds a step with its own evidence requirements<sup class="fnref"><a href="#fn3" id="r3">3</a></sup>.</p></div>
-      <div class="an-card"><h4>Compensation and reuse</h4><p>Compensation is assessed under the 1919 Act with set-off for unpaid levy, and the local authority must then fund and deliver reuse, which no data model would address<sup class="fnref"><a href="#fn2" id="r2">2</a></sup>.</p></div>
-    </div>
-    <div class="body-col" style="margin-top:34px">
-      <p>Definitions add a further complication. The 1990 Act asks whether a site detracts from the amenity, character or appearance of the area, whereas the proposed Derelict Property Tax would ask whether a property is in use and suitable for use<sup class="fnref"><a href="#fn1" id="r1">1</a></sup>, so the same building could be treated differently under each. The sections that follow set out how Irish data is held, why some approaches used abroad could face constitutional challenges, and how a federated model might help with the first four barriers.</p>
-    </div>
   </div>
 </section>
 
@@ -436,7 +422,7 @@ ol.notes a{color:var(--link)}
 <!-- ============ THE 12-MONTH WINDOW ============ -->
 <section id="classify">
   <div class="wrap">
-    <div class="section-kicker">The core mechanism</div>
+    <div class="section-kicker">The core concept</div>
     <h2>A rolling 12-month window, not a snapshot</h2>
     <p class="lede">This is the model's central feature, and it is intended to address both the noise in the census and the Vacant Homes Tax's reliance on self-declaration.</p>
 
@@ -522,7 +508,7 @@ ol.notes a{color:var(--link)}
       </div>
     </div>
 
-    <div class="body-col" style="margin-top:50px">
+    <div class="body-col" style="margin-top:50px" hidden>
       <h3 style="font-weight:800;font-size:24px;margin-bottom:12px;letter-spacing:-.015em">Who owns it</h3>
       <p>Responsibility could be split between three bodies, because no single one appears suitable alone.</p>
       <p>The <strong>CSO</strong> is unlikely to be the right owner, because the Statistics Act ring-fence that makes it a safe home for statistics also bars anything it holds from being used for enforcement.</p>
@@ -531,6 +517,7 @@ ol.notes a{color:var(--link)}
       <p>Much of the legal framework may already exist, because the Data Sharing and Governance Act 2019<sup class="fnref"><a href="#fn5" id="r5">5</a></sup> provides for data-sharing agreements, a Data Governance Board and designated base registries, although it appears to be little used.</p>
     </div>
 
+    <div hidden>
     <h2 style="margin-top:90px">Every signal is tested</h2>
     <p class="lede">The engine would act only on a sustained, corroborated contradiction between what is declared and what the 12-month window shows. A single weak signal would be treated as noise, whereas several independent signals that persist and point the same way would raise a flag. The output would be a ranked worklist for staff rather than an automatic penalty, and the owner would see the flag first.</p>
     <div class="recon">
@@ -571,11 +558,12 @@ ol.notes a{color:var(--link)}
     <div class="body-col" style="margin-top:36px">
       <p>The third card shows the limit of the approach. The hardest dereliction cases, such as unregistered title, unadministered estates and untraceable owners, are unlikely to be resolved by any engine, but the model could give local authorities a prioritised list of the addresses that need investigation where today nobody may know the building is a problem. It could also close one gap directly, because declaring a property "uninhabitable" to Revenue currently earns a tax exemption and nothing more, whereas under the model that declaration could refer the property to the local authority for review for the derelict register and, if the tax is enacted, the Derelict Property Tax register.</p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- ============ ANNOTATED MODEL ============ -->
-<section id="anatomy">
+<section id="anatomy" hidden>
   <div class="wrap">
     <div class="section-kicker">The model, annotated</div>
     <h2>A federated exchange, not a national database</h2>
@@ -664,6 +652,26 @@ ol.notes a{color:var(--link)}
   </div>
 </section>
 
+<!-- ============ BARRIERS TO COMPULSORY PURCHASE ============ -->
+<section id="barriers">
+  <div class="wrap">
+    <div class="section-kicker">The barriers</div>
+    <h2>Barriers to compulsory purchase</h2>
+    <p class="lede">Local authorities have powers under the Derelict Sites Act 1990 to acquire derelict sites compulsorily<sup class="fnref"><a href="#fn2" id="r2">2</a></sup>, but each step depends on identifying the owner, serving them correctly and being able to show that this was done. The barriers below are the ones the data could most plausibly affect.</p>
+    <div class="an-grid g3" style="margin-top:34px">
+      <div class="an-card"><h4>Finding the owner</h4><p>A local authority must identify the owner before it can negotiate or serve notice. Title that is unregistered or out of date may leave the owner hard to trace<sup class="fnref"><a href="#fn8" id="r8">8</a></sup>.</p></div>
+      <div class="an-card"><h4>Serving notice correctly</h4><p>The Act requires notice to be served and advertised, and a consent application can fail if those requirements are not met. An Coimisiún Pleanála appears to have refused consent on this basis in at least one recent case<sup class="fnref"><a href="#fn3" id="r3">3</a></sup>.</p></div>
+      <div class="an-card"><h4>Estates and absent heirs</h4><p>Where an owner has died and the estate has not been administered, there may be nobody to negotiate with, to serve or to pay compensation to.</p></div>
+      <div class="an-card"><h4>Company and trust ownership</h4><p>The beneficial owner behind a company-held folio is not linked to property records, and access to the beneficial ownership register is now limited to those with a legitimate interest<sup class="fnref"><a href="#fn6" id="r6">6</a></sup>.</p></div>
+      <div class="an-card"><h4>Objection and consent</h4><p>An objection that is not withdrawn means the local authority must seek consent from An Coimisiún Pleanála, which adds a step with its own evidence requirements<sup class="fnref"><a href="#fn3" id="r3">3</a></sup>.</p></div>
+      <div class="an-card"><h4>Compensation and reuse</h4><p>Compensation is assessed under the 1919 Act with set-off for unpaid levy, and the local authority must then fund and deliver reuse, which no data model would address<sup class="fnref"><a href="#fn2" id="r2">2</a></sup>.</p></div>
+    </div>
+    <div class="body-col" style="margin-top:34px">
+      <p>Definitions add a further complication. The 1990 Act asks whether a site detracts from the amenity, character or appearance of the area, whereas the proposed Derelict Property Tax would ask whether a property is in use and suitable for use<sup class="fnref"><a href="#fn1" id="r1">1</a></sup>, so the same building could be treated differently under each. The next section reads the barriers against the exchange and sets out where it could help and where it probably would not.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ============ WILL IT HELP ============ -->
 <section id="verdict">
   <div class="wrap">
@@ -691,7 +699,7 @@ ol.notes a{color:var(--link)}
 </section>
 
 <!-- ============ WHAT CHANGES ============ -->
-<section id="payoff">
+<section id="payoff" hidden>
   <div class="wrap">
     <div class="section-kicker">What changes</div>
     <h2>What each body gets</h2>
@@ -834,7 +842,7 @@ var flowInfo = {
   key:{t:'Exchange layer',h:'Join key service',p:'The service would resolve every query to the Eircode or Building ID, using exact matches where Eircode and folio align, probabilistic address matching where they do not, and a manual queue for the rest, with each match carrying a confidence score.'},
   rec:{t:'Exchange layer',h:'Reconciliation engine (rolling 12-month classifier)',p:'This is the part that X-Road does not have. For every dwelling it would keep a 12-month view of all signals, assign one of five use-states (occupied, transient, long-term recoverable, derelict or holiday) and flag sustained, corroborated contradictions between what is declared and what is observed, producing a ranked worklist for staff to review rather than a verdict.'},
   log:{t:'Exchange layer',h:'Immutable query log',p:'Every access by every official would be recorded permanently and be visible to the property owner. This is Estonia\u2019s transparency mechanism and is probably the strongest answer to the Public Services Card objection, since unjustified access could then be detected and penalised.'},
-  enf:{t:'Gateway',h:'Enforcement gateway (identified, case-level)',p:'The gateway would release named, address-level records only to bodies acting under a specific legal power, such as a local authority serving a derelict sites notice or Revenue assessing a tax, and would be purpose-bound under the Data Sharing and Governance Act 2019.'},
+  enf:{t:'Gateway',h:'Enforcement gateway (identified, case-level)',p:'The gateway would release named, address-level records only to bodies acting under a specific legal power, such as a local authority serving a derelict sites notice or Revenue assessing a tax, and would be purpose-bound under the Data Sharing and Governance Act 2019<sup class="fnref"><a href="#fn5">5</a></sup>.'},
   stat:{t:'Gateway',h:'Statistical gateway (anonymised, aggregate)',p:'This would be a one-way route into the Statistics Act ring-fence, where record-level data goes in for linkage and only small-area aggregates, with small numbers suppressed, come out, and nothing that enters could be used for enforcement.'},
   la:{t:'Consumer',h:'Local authorities',p:'Local authorities would receive the owner to serve, current address, burdens and beneficial owner for each case, plus a prioritised queue of the hard files, and unpaid charges could be registered as burdens on the folio so that the debt stays with the property if it is sold.'},
   revc:{t:'Consumer',h:'Revenue',p:'VHT and proposed Derelict Property Tax liability could be pre-populated from independent 12-month signals, so that it no longer depends only on honest self-declaration, and an "uninhabitable" LPT claim could go to the local authority for derelict review instead of ending as an exemption.'},
